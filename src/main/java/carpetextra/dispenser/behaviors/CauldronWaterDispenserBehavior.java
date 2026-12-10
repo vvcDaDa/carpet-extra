@@ -28,7 +28,7 @@ import net.minecraft.world.event.GameEvent;
 
 public class CauldronWaterDispenserBehavior extends DispenserBehaviorHelper {
     @Override
-    protected ItemStack dispenseSilently(BlockPointer pointer, ItemStack stack) {
+    protected ItemStack dispenseStack(BlockPointer pointer, ItemStack stack) {
         this.setSuccess(true);
         Item item = stack.getItem();
         ServerWorld world = pointer.world();

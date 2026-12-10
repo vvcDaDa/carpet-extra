@@ -3,7 +3,7 @@ package carpetextra.dispenser.behaviors;
 import carpetextra.dispenser.DispenserItemUsageContext;
 import carpetextra.utils.BlockTransformerUtils;
 import net.minecraft.block.DispenserBlock;
-import net.minecraft.block.dispenser.FallibleItemDispenserBehavior;
+import carpetextra.dispenser.DispenserBehaviorHelper;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemUsageContext;
 import net.minecraft.server.world.ServerWorld;
@@ -13,9 +13,9 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.Vec3d;
 
-public class TillSoilDispenserBehavior extends FallibleItemDispenserBehavior {
+public class TillSoilDispenserBehavior extends DispenserBehaviorHelper {
     @Override
-    protected ItemStack dispenseSilently(BlockPointer pointer, ItemStack stack) {
+    protected ItemStack dispenseStack(BlockPointer pointer, ItemStack stack) {
         this.setSuccess(true);
         ServerWorld world = pointer.world();
         Direction dispenserFacing = pointer.state().get(DispenserBlock.FACING);

@@ -5,7 +5,7 @@ import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.DispenserBlock;
 import net.minecraft.block.FlowerPotBlock;
-import net.minecraft.block.dispenser.FallibleItemDispenserBehavior;
+import carpetextra.dispenser.DispenserBehaviorHelper;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;
@@ -13,9 +13,9 @@ import net.minecraft.util.math.BlockPointer;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.event.GameEvent;
 
-public class FlowerPotDispenserBehavior extends FallibleItemDispenserBehavior {
+public class FlowerPotDispenserBehavior extends DispenserBehaviorHelper {
     @Override
-    protected ItemStack dispenseSilently(BlockPointer pointer, ItemStack stack) {
+    protected ItemStack dispenseStack(BlockPointer pointer, ItemStack stack) {
         this.setSuccess(true);
         Item item = stack.getItem();
         ServerWorld world = pointer.world();
