@@ -4,7 +4,7 @@ import java.util.List;
 
 import carpetextra.fakes.AnimalEntityInterface;
 import net.minecraft.block.DispenserBlock;
-import net.minecraft.block.dispenser.FallibleItemDispenserBehavior;
+import carpetextra.dispenser.DispenserBehaviorHelper;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.EntityTypes;
 import net.minecraft.entity.passive.AnimalEntity;
@@ -18,9 +18,9 @@ import net.minecraft.util.math.BlockPointer;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
 
-public class FeedAnimalDispenserBehavior extends FallibleItemDispenserBehavior {
+public class FeedAnimalDispenserBehavior extends DispenserBehaviorHelper {
     @Override
-    protected ItemStack dispenseSilently(BlockPointer pointer, ItemStack stack) {
+    protected ItemStack dispenseStack(BlockPointer pointer, ItemStack stack) {
         this.setSuccess(true);
         ServerWorld world = pointer.world();
         BlockPos frontBlockPos = pointer.pos().offset(pointer.state().get(DispenserBlock.FACING));

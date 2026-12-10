@@ -6,7 +6,7 @@ import java.util.Optional;
 import carpetextra.mixins.MooshroomEntity_StatusEffectAccessorMixin;
 import net.minecraft.block.DispenserBlock;
 import net.minecraft.block.SuspiciousStewIngredient;
-import net.minecraft.block.dispenser.FallibleItemDispenserBehavior;
+import carpetextra.dispenser.DispenserBehaviorHelper;
 import net.minecraft.component.type.SuspiciousStewEffectsComponent;
 import net.minecraft.entity.EntityTypes;
 import net.minecraft.entity.passive.MooshroomEntity;
@@ -21,9 +21,9 @@ import net.minecraft.util.math.BlockPointer;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
 
-public class FeedMooshroomDispenserBehavior extends FallibleItemDispenserBehavior {
+public class FeedMooshroomDispenserBehavior extends DispenserBehaviorHelper {
     @Override
-    protected ItemStack dispenseSilently(BlockPointer pointer, ItemStack stack) {
+    protected ItemStack dispenseStack(BlockPointer pointer, ItemStack stack) {
         this.setSuccess(true);
         ServerWorld world = pointer.world();
         BlockPos frontBlockPos = pointer.pos().offset(pointer.state().get(DispenserBlock.FACING));

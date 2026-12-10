@@ -29,7 +29,7 @@ There are also lots of other carpet extensions out there, adding countless new r
 
 ## Updated to the NEWEST VERSION
 
-Download the 26.3 JAR from [the 26.3 release](https://github.com/vvcDaDa/carpet-extra/releases/tag/v26.3).
+Download the 26.4 JAR from [the 26.4 release](https://github.com/vvcDaDa/carpet-extra/releases/tag/v26.4).
 
 PS: Since this mod is usually not updated in a timely manner and may even miss some versions, this repository is dedicated to addressing the mod’s version update issues and will be maintained by [Codex](https://github.com/codex) on a long-term basis.
 

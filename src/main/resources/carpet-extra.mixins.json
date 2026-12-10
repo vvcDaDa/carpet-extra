@@ -24,14 +24,10 @@
     "DispenserBlockEntity_craftingMixin",
 
     "DispenserBlock_GetCustomBehaviorMixin",
-    "DispenserBehaviorChestMixin",
-    "DispenserBehaviorGlowstoneMixin",
-    "DispenserBehaviorCarvedPumpkinMixin",
-    "DispenserBehaviorMobHeadMixin",
+    "DispenserBlock_craftingDropperMixin",
     "MooshroomEntity_StatusEffectAccessorMixin",
     "BlockTransformerComponent_allowUseWithoutPlayerMixin",
     "FlowerPotBlock_ContentAccessorMixin",
-    "BoatItemAccessorMixin",
     "SculkCatalystMixin",
 
     "VillagerEntity_wartFarmMixin",

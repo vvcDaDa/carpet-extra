@@ -6,7 +6,7 @@ import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.DispenserBlock;
-import net.minecraft.block.dispenser.FallibleItemDispenserBehavior;
+import carpetextra.dispenser.DispenserBehaviorHelper;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.hit.BlockHitResult;
@@ -15,7 +15,7 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.Vec3d;
 
-public class ToggleBlockDispenserBehavior extends FallibleItemDispenserBehavior {
+public class ToggleBlockDispenserBehavior extends DispenserBehaviorHelper {
     public static final Set<Block> TOGGLEABLE_BLOCKS = Set.of(
         Blocks.OAK_BUTTON,
         Blocks.SPRUCE_BUTTON,
@@ -42,7 +42,7 @@ public class ToggleBlockDispenserBehavior extends FallibleItemDispenserBehavior 
     );
 
     @Override
-    protected ItemStack dispenseSilently(BlockPointer pointer, ItemStack stack) {
+    protected ItemStack dispenseStack(BlockPointer pointer, ItemStack stack) {
         this.setSuccess(true);
         ServerWorld world = pointer.world();
         Direction dispenserFacing = pointer.state().get(DispenserBlock.FACING);
